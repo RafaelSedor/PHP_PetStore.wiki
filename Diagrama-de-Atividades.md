@@ -39,4 +39,4 @@ Você pode visualizar o diagrama de atividades do sistema clicando no link abaix
 
 Para uma explicação detalhada do diagrama de atividades e os fluxos descritos, assista ao vídeo de apresentação abaixo:
 
-[**Vídeo Explicativo do Diagrama - YouTube**](URL_DO_VIDEO_AQUI)
+[**Vídeo Explicativo do Diagrama - YouTube**](https://youtu.be/gIBOhHH4CoA)
